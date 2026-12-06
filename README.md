@@ -38,7 +38,7 @@ Set `FORCE = true` in `main_project2.m` after changing `config_link.m`.
 | `plot_run.m` | time plots of mode, goodput, BER and Q |
 | `main_project2.m` | runs all experiments |
 | `live_demo.m` | live GUI demo |
-| `docs/` | technical report and study guides |
+| `docs/` | technical report pdf |
 
 ## Key results (unseen test scenarios)
 | Strategy | Goodput [Gb/s] | Blocks meeting BER 1e-9 |
